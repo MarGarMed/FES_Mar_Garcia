@@ -95,4 +95,11 @@ print(f"El màxim es: {max} i el mínim: {min}")
 # Exercici 10: Palíndrom
 # Crea una funció es_palindrom(text) que retorni True si una paraula es llegeix igual d'esquerra a dreta
 # que de dreta a esquerra (ignorant majúscules i minúscules), i False en cas contrari.
-es_palindrom(text)
+def es_palindrom(text):
+    txet = text[::-1]
+    if txet == text:
+        return True
+    else: return False
+
+text = input("Insereix un text: ")
+print(es_palindrom(text))
