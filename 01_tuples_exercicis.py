@@ -10,3 +10,10 @@ print(num.count(3))
 
 # 3️⃣ Crea una funció que rebi una tupla amb números i retorni una tupla nova amb els números ordenats de menor a major.
 def ordenar(num):
+    nova = sorted(num)
+    return nova
+
+hola = (4,6,8,2,1,9,70,-3)
+adeu = ordenar(hola)
+print(adeu)
+
