@@ -9,9 +9,12 @@
 # components x i y amb sqrt(x * x + y * y).
 # Entrada: x = 3.0, y = 4.0. Sortida esperada: 5.0.
 # Cas límit: x = 0.0, y = 0.0 ha de donar 0.0.
-x = 3.0
+x = 2.0
 y = 4.0
 # TODO: escriu les importacions i els càlculs.
+import math as matematiques
+print(matematiques.sqrt(x*x + y*y))
+
 
 # Exercici 2 - Bàsic. Conversions reutilitzables
 # Importa conversions amb l'àlies conv i utilitza les seves funcions.
@@ -22,6 +25,14 @@ y = 4.0
 temperatures = [-10.0, 0.0, 25.0]
 tensions_mv = [0, 3300, 5000]
 # TODO: obtén i mostra dues llistes amb les conversions.
+import conversions as conv
+temp_k = []
+for i in temperatures:
+    temp_k.append(conv.celsius_a_kelvin(i))
+tens_v = []
+for i in tensions_mv:
+    tens_v.append(conv.milivolts_a_volts())
+
 
 # Exercici 3 - Intermedi. Resum d'una xarxa de sensors
 # Importa únicament mitjana del mòdul sensors.
